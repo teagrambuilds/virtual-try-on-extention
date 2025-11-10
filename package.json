@@ -1,0 +1,19 @@
+{
+  "name": "virtual-try-on-extention",
+  "version": "1.0.0",
+  "description": "MVP for Virtual-Try-On Chrome extention",
+  "keywords": [
+    "Vitrual",
+    "try-on"
+  ],
+  "license": "ISC",
+  "author": "Teodora",
+  "type": "module",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}
